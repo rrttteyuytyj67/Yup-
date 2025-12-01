@@ -1,0 +1,124 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #f7f7f7;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    font-size: 13px;
+    gap: 5px;
+
+}
+nav{
+    width: 100%;
+    box-shadow: 0 1px 6px rgba(0, gr0een, blu0e, alph0.08a);
+
+}
+menu{
+    width: 100%;
+    background-color: black;
+    display: flex;
+    
+    justify-content: space-around;
+    align-items: center;
+    padding: 9px;
+}
+a{
+    text-decoration: none;
+}
+li{
+    list-style: none;
+}
+menu ul{
+    display: flex;
+}
+menu ul li a{
+    padding: 13px;
+    color: whitesmoke;
+}
+menu ul li a:hover{
+    background-color: whitesmoke;
+    color: black;
+        padding: 13px;
+
+ 
+}
+.right input{
+    padding: 5px;
+    border-radius: 5px;
+    outline: green;
+}
+.right form{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.right input[type='search']
+{
+    padding: 6px;
+    outline: none;
+    transition: 0.3s; 
+
+}
+.right input[type='submit']
+{
+    cursor: pointer;
+   
+}
+.main{
+    background-color: #f7f7f7;
+}
+
+
+@media (max-width:768px)
+{
+    .right
+
+    {
+        display: none;
+    }
+}
+</style>
+</head>
+
+<body>
+    <nav>
+        <menu>
+            <div class="left">
+                <a href="#">
+                    <img src="logo" alt="" style="width: 50px; ">
+                </a>
+
+            </div>
+            <div class="center">
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Register</a></li>
+                    <li><a href="#">Login</a></li>
+                </ul>
+            </div>
+            <div class="right">
+                <form action="index.html" method="post">
+                    <input type="search" placeholder="Search...">
+                    <input type="submit" value="Serach">
+                </form>
+            </div>
+        </menu>
+    </nav>
+    <main>
+
+    </main>
+    </main>
+</body>
+
+</html>
